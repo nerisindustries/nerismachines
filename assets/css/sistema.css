@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body.system-page{margin:0;background:#080808;color:#e8e4dc;font-family:Inter,Arial,sans-serif;min-height:100vh}
+.system-wrap{width:min(1100px,92%);margin:0 auto;padding:54px 0}
+.system-brand{font-family:Cinzel,serif;letter-spacing:3px;color:#c5a46d;text-decoration:none;font-size:14px}
+.system-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 4%;border-bottom:1px solid #28231c}
+.system-nav a{color:#e8e4dc;text-decoration:none;margin-left:20px;font-size:12px;letter-spacing:1.5px}
+.system-nav a:hover{color:#c5a46d}
+.system-kicker{color:#c5a46d;letter-spacing:3px;font-size:11px;text-transform:uppercase}
+.system-title{font-family:Cinzel,serif;font-size:clamp(30px,5vw,54px);font-weight:500;margin:12px 0 30px}
+.system-card{background:#111;border:1px solid #30291f;padding:28px;border-radius:2px;box-shadow:0 18px 60px #0008}
+.system-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.system-page label{display:block;color:#c9c0b2;font-size:12px;letter-spacing:1px;margin:16px 0 7px}
+.system-page input,.system-page textarea,.system-page select{width:100%;background:#090909;color:#eee;border:1px solid #39332b;border-radius:0;padding:13px}
+.system-page textarea{min-height:110px;resize:vertical}
+.system-button{display:inline-block;background:#c5a46d;color:#080808;border:0;padding:14px 22px;text-decoration:none;text-transform:uppercase;letter-spacing:1.5px;font-size:11px;font-weight:700;margin-top:20px;cursor:pointer}
+.system-button:hover{background:#e1c18b;color:#080808}
+.system-link{color:#c5a46d;text-decoration:none}
+.system-muted{color:#aaa;font-size:13px;line-height:1.7}
+.system-alert{padding:13px 16px;background:#241b14;border-left:3px solid #c5a46d;margin:16px 0;color:#ead9bf}
+.system-table{width:100%;border-collapse:collapse;margin-top:18px;font-size:13px}
+.system-table th,.system-table td{padding:13px;border-bottom:1px solid #30291f;text-align:left;vertical-align:top}
+.system-table th{color:#c5a46d;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.system-pill{display:inline-block;padding:5px 8px;border:1px solid #8a7149;color:#d8bd8e;font-size:10px;text-transform:uppercase}
+@media(max-width:650px){.system-nav{display:block}.system-nav div{margin-top:14px}.system-nav a{margin:0 12px 0 0}.system-card{padding:20px}.system-table{font-size:11px}.system-table th,.system-table td{padding:8px}}

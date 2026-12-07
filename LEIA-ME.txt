@@ -1,0 +1,40 @@
+CONEXÃO AUTOMOTIVA — PACOTE ORGANIZADO COM PHP
+
+ESTRUTURA
+- index.php: página inicial da garagem.
+- mustang.php, gtr.php, challenger.php, aventador.php, voyage.php, opala.php: páginas individuais.
+- assets/css e assets/js: CSS e JavaScript separados por página.
+- assets/img, assets/video, assets/audio: mídias que vieram no ZIP, organizadas por tipo.
+- login.php e cadastro.php: acesso do cliente.
+- solicitar-pedido.php: formulário de solicitação de pedido.
+- pedido-confirmado.php: confirmação após registrar a solicitação.
+- meus-pedidos.php: acompanhamento pelo cliente.
+- admin/: painel privado para administrar veículos, clientes e pedidos.
+- banco.sql: banco de dados completo em um único arquivo.
+
+COMO INSTALAR NO XAMPP
+1. Extraia a pasta conexao_automotiva para C:\xampp\htdocs\
+2. Abra o XAMPP e inicie Apache e MySQL.
+3. Acesse http://localhost/phpmyadmin
+4. Importe o arquivo banco.sql.
+5. Se seu MySQL usar usuário/senha diferentes, altere DB_USER e DB_PASS em config.php.
+6. Acesse http://localhost/conexao_automotiva/index.php
+7. Para criar o primeiro administrador, abra http://localhost/conexao_automotiva/admin/criar-admin.php
+8. Crie o administrador com senha de pelo menos 10 caracteres.
+9. APAGUE admin/criar-admin.php depois de criar a conta.
+10. Entre em http://localhost/conexao_automotiva/admin/login.php
+
+COMO FUNCIONA A SOLICITAÇÃO
+- O botão TENHO INTERESSE de cada página leva à solicitação daquele veículo.
+- O cliente precisa entrar ou criar cadastro.
+- A solicitação registra cliente, veículo, preço informado no momento, telefone, observações, data e status Pendente.
+- Não existe pagamento online nem integração com cartão/Pix.
+- O cliente acompanha o status em Meus Pedidos.
+- O administrador vê pedidos e pode mudar o status para Pendente, Em negociação, Concluído ou Cancelado.
+
+OBSERVAÇÃO SOBRE AS MÍDIAS
+O ZIP original não continha as mídias específicas da pasta midia para GT-R, Challenger, Aventador, Voyage e Opala. As referências foram preservadas em assets/midia/<veiculo>/ e os nomes esperados estão em assets/midia/README.txt.
+Os vídeos, imagens e áudio do Mustang e os demais arquivos enviados foram movidos para as pastas organizadas por tipo.
+
+IMPORTANTE
+Este pacote é uma base de desenvolvimento local. Antes de publicar na internet, configure credenciais fortes, HTTPS, backup e permissões adequadas no servidor.
